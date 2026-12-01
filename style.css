@@ -1,0 +1,336 @@
+@font-face {
+    font-family: 'Pribylskaia';
+    src: url('fonts/pribulskaya.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --main-bg: #0a0a0a;
+    --card-bg: #151515;
+    --main-text: #ffffff;
+    --accent-gold: #FFD700;
+    --visited-gold: #d4af37;
+    --oscar-red: #E32636;
+    --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --font-hollywood: 'Pribylskaia', Georgia, serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--main-bg);
+    color: var(--main-text);
+    font-family: var(--font-main);
+    line-height: 1.6;
+    padding: 0 20px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 2px solid var(--accent-gold);
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: var(--accent-gold);
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header .subtitle {
+    font-size: 1.4rem;
+    color: #cccccc;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+a {
+    color: var(--accent-gold);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: color 0.3s ease, background-color 0.3s ease, outline 0.2s ease;
+}
+
+a:visited {
+    color: var(--visited-gold);
+}
+
+a:hover {
+    color: var(--main-bg);
+    background-color: var(--accent-gold);
+}
+
+a:focus {
+    outline: 2px solid var(--oscar-red);
+    outline-offset: 4px;
+}
+
+a:active {
+    background-color: var(--oscar-red);
+    color: var(--main-text);
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+section h2 {
+    font-family: var(--font-hollywood);
+    font-size: 2rem;
+    color: var(--accent-gold);
+    margin-bottom: 25px;
+    border-left: 4px solid var(--oscar-red);
+    padding-left: 12px;
+}
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #2a2a2a;
+}
+
+.avatar {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--accent-gold);
+    flex-shrink: 0;
+}
+
+.skills ul {
+    list-style-position: inside;
+    margin-top: 10px;
+}
+
+.skills li {
+    margin-bottom: 8px;
+}
+
+.flex-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.movie-card {
+    position: relative;
+    flex: 0 0 calc((100% - 50px) / 3);
+    background-color: var(--card-bg);
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 20px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-gold);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 215, 0, 0.2);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.movie-card:hover .overlay {
+    opacity: 1;
+}
+
+.mini-poster {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.card-info {
+    position: relative;
+    z-index: 2;
+}
+
+.project-title {
+    font-size: 1.3rem;
+    color: var(--accent-gold);
+    margin-bottom: 8px;
+}
+
+.directors-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.director-card {
+    background-color: var(--card-bg);
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    transition: border-color 0.3s ease;
+}
+
+.director-card:hover {
+    border-color: var(--accent-gold);
+}
+
+.director-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.director-card h3 {
+    color: var(--accent-gold);
+    margin-bottom: 6px;
+    font-size: 1.2rem;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    max-width: 450px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--accent-gold);
+}
+
+form input,
+form textarea {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    padding: 15px;
+    background-color: #1a1a1a;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: var(--main-text);
+    font-family: var(--font-main);
+    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, outline 0.2s ease;
+}
+
+form input:focus,
+form textarea:focus,
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--accent-gold);
+    outline-offset: 2px;
+    border-color: var(--accent-gold);
+    box-shadow: 0 0 8px rgba(255, 215, 0, 0.35);
+}
+
+.submit-btn,
+button {
+    background-color: var(--oscar-red);
+    color: var(--main-text);
+    border: none;
+    padding: 14px 30px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover,
+button:hover {
+    background-color: var(--accent-gold);
+    color: var(--main-bg);
+}
+
+.submit-btn:focus,
+button:focus {
+    outline: 2px solid var(--accent-gold);
+    outline-offset: 4px;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.submit-btn:active,
+button:active {
+    transform: scale(0.97);
+}
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    color: #aaaaaa;
+}
+
+@media (max-width: 768px) {
+    .main-nav {
+        gap: 15px;
+    }
+
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .movie-card {
+        flex: 0 0 calc((100% - 25px) / 2);
+    }
+
+    .directors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    .movie-card {
+        flex: 0 0 100%;
+    }
+
+    .directors-grid {
+        grid-template-columns: 1fr;
+    }
+}

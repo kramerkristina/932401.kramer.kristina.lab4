@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крамер Кристина — Любитель кино и сериалов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 style="font-weight: 700; font-family: var(--font-hollywood);">Крамер Кристина</h1>
+        <p class="subtitle">Любитель кино и сериалов</p>
+        <nav class="main-nav">
+            <a href="#about">Обо мне</a>
+            <a href="#top-movies">Топ сериалов</a>
+            <a href="#directors">Любимые режиссёры</a>
+            <a href="#contact">Связаться</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="about-section">
+            <img src="photo/avatar.jpg" alt="Фото профиля" class="avatar">
+            <div class="skills">
+                <h2>Мой профиль</h2>
+                <ul>
+                    <li>Разбор структуры сюжета</li>
+                    <li>Понимание базовых принципов операторской работы</li>
+                    <li>Оценка цветокоррекции и визуального стиля</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="top-movies">
+            <h2>Топ-сериалов для просмотра</h2>
+            <div class="flex-cards-container">
+                <article class="movie-card">
+                    <div class="overlay"></div>
+                    <img src="photo/you-poster.jpg" alt="Постер сериала Ты" class="mini-poster">
+                    <div class="card-info">
+                        <h3 class="project-title">Ты</h3>
+                        <p class="movie-genre"><strong>Жанр:</strong> Психологический триллер</p>
+                        <p class="movie-year"><strong>Год:</strong> 2018 – 2025</p>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <div class="overlay"></div>
+                    <img src="photo/got-poster.jpg" alt="Постер сериала Игра престолов" class="mini-poster">
+                    <div class="card-info">
+                        <h3 class="project-title">Игра престолов</h3>
+                        <p class="movie-genre"><strong>Жанр:</strong> Фэнтези, драма</p>
+                        <p class="movie-year"><strong>Год:</strong> 2011 – 2019</p>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <div class="overlay"></div>
+                    <img src="photo/chernobyl-poster.jpg" alt="Постер сериала Чернобыль" class="mini-poster">
+                    <div class="card-info">
+                        <h3 class="project-title">Чернобыль</h3>
+                        <p class="movie-genre"><strong>Жанр:</strong> Историческая драма</p>
+                        <p class="movie-year"><strong>Год:</strong> 2019</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="directors" class="directors-section">
+            <h2>Любимые режиссёры и шоураннеры</h2>
+            <div class="directors-grid">
+                <article class="director-card">
+                    <picture>
+                        <source srcset="photo/murphy.webp" type="image/webp">
+                        <img src="photo/murphy.webp" alt="Райан Мёрфи">
+                    </picture>
+                    <h3>Райан Мёрфи</h3>
+                    <p>Американская история ужасов, Монстр, Рэтчед</p>
+                </article>
+
+                <article class="director-card">
+                    <picture>
+                        <source srcset="photo/wan.webp" type="image/webp">
+                        <img src="photo/wan.webp" alt="Джеймс Ван">
+                    </picture>
+                    <h3>Джеймс Ван</h3>
+                    <p>Пила, Заклятие, Астрал</p>
+                </article>
+
+                <article class="director-card">
+                    <picture>
+                        <source srcset="photo/lawrence.webp" type="image/webp">
+                        <img src="photo/lawrence.webp" alt="Фрэнсис Лоуренс">
+                    </picture>
+                    <h3>Фрэнсис Лоуренс</h3>
+                    <p>Голодные игры, Константин, Я — легенда</p>
+                </article>
+
+                <article class="director-card">
+                    <picture>
+                        <source srcset="photo/rothenberg.webp" type="image/webp">
+                        <img src="photo/rothenberg.webp" alt="Джейсон Ротенберг">
+                    </picture>
+                    <h3>Джейсон Ротенберг</h3>
+                    <p>Сотня (The 100)</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Обсудить фильм или предложить к просмотру</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="sender-name">Ваше имя:</label>
+                    <input type="text" id="sender-name" name="sender-name" placeholder="Введите ваше имя" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="sender-email">Ваш Email:</label>
+                    <input type="email" id="sender-email" name="sender-email" placeholder="example@mail.ru" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="movie-message">Рекомендация или отзыв:</label>
+                    <textarea id="movie-message" name="movie-message" rows="4" placeholder="Напишите, какой фильм или сериал стоит посмотреть..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Отправить</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Крамер Кристина. Все права защищены.</p>
+        <p><a href="https://github.com/kramerkristina" target="_blank" rel="noopener noreferrer">Мой профиль на GitHub</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
